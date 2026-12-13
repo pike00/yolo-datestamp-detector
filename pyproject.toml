@@ -1,0 +1,9 @@
+[project]
+name = "yolo-datestamp-detector"
+version = "0.1.0"
+description = "YOLO detector and OCR pipeline for date stamps in scanned photos"
+requires-python = ">=3.14"
+dependencies = []
+
+[tool.uv]
+package = false
