@@ -11,7 +11,7 @@ Fine-tuned YOLO detector for orange LED date stamps in scanned 4x6 photos. Stamp
 ## Quick start
 
 ```bash
-# Install deps
+# Set up the project environment; uv run resolves each script's dependencies
 uv sync
 
 # Annotate images (label stamp regions)
